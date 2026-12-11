@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Nayeem M. Muzahid — Portfolio
 
-## Getting Started
+A responsive personal portfolio showcasing professional experience, technical skills, and selected professional and personal projects. Built with Next.js App Router, React, and TypeScript, with content maintained in a single JSON file.
 
-First, run the development server:
+## Getting started
+
+Install dependencies and start the development server:
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000). On Windows, use `npm.cmd` in place of `npm` if PowerShell blocks npm scripts.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Other available commands:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build  # Create a production build
+npm start      # Serve the production build
+npm run lint   # Run ESLint
+```
 
-## Learn More
+Run `npm run build` before `npm start`.
 
-To learn more about Next.js, take a look at the following resources:
+## Editing content
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Update `src/utils/data.json` to change the profile, navigation, skills, experience, projects, section headings, and contact details. Changes are included when the site is built or rebuilt.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Projects are grouped by their `type`, which must be `Professional` or `Personal`. Each project has a name, an array of technologies, a description, a type, a `url`, and a `repository`. The project link uses `url` when present and falls back to `repository`; leave both empty to hide the link. Set `profile.resume` to a URL to display the resume link.
 
-## Deploy on Vercel
+## Project structure
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- `src/app/page.tsx` — portfolio page and section rendering
+- `src/app/layout.tsx` — root layout and metadata
+- `src/app/globals.css` — responsive styles and light/dark themes
+- `src/components/Icon.tsx` — shared SVG icons
+- `src/utils/data.json` — portfolio content
+- `public/referecene-file/portfolio.html` — original design reference
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The site includes a keyboard-accessible theme toggle, skip link, and responsive layouts. It uses the reference design's CSS and system font stack.

@@ -10,11 +10,13 @@ export default function Home() {
   const socials = [
     { label: "GitHub", url: profile.github },
     { label: "LinkedIn", url: profile.linkedin },
+    { label: "Gmail", url: profile.email ? `mailto:${profile.email}` : "" },
+    { label: "WhatsApp", url: profile.whatsapp ? `https://wa.me/${profile.whatsapp}` : "" },
     { label: "Resume", url: profile.resume },
   ].filter((link) => link.url);
 
   return <>
-    <input type="checkbox" id="dark-mode" className="theme-input" aria-label="Dark mode" />
+    <input type="checkbox" id="dark-mode" className="theme-input" aria-label="Dark mode" defaultChecked />
     <div className="page">
       <a className="skip" href="#main">Skip to content</a>
       <div className="container">
@@ -58,6 +60,7 @@ export default function Home() {
           <div><p className="eyebrow">{contact.eyebrow}</p><h2>{contact.heading}</h2></div>
           <div className="contact-links">
             {profile.email && <a href={`mailto:${profile.email}`}><Icon name="email" />{profile.email}</a>}
+            {profile.whatsapp && <a href={`https://wa.me/${profile.whatsapp}`}><Icon name="whatsapp" />WhatsApp: +{profile.whatsapp}</a>}
             {profile.github && <a href={profile.github}><Icon name="github" />{displayUrl(profile.github)}</a>}
             {profile.linkedin && <a href={profile.linkedin}><Icon name="linkedin" />{displayUrl(profile.linkedin)}</a>}
           </div>

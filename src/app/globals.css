@@ -74,6 +74,11 @@ nav {
   cursor:pointer}
 .theme-toggle:hover {
   background:var(--hover)}
+.theme-toggle span {
+  display:grid;
+  place-items:center}
+.theme-toggle svg {
+  display:block}
 svg {
   width:19px;
   height:19px;
