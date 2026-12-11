@@ -26,9 +26,10 @@
         "name": "Nayeem M. Muzahid",
         "title": "Frontend-focused Full-Stack Engineer",
         "bio": "I build scalable web applications, visual builders and interactive user experiences, with hands-on backend development and AI integration.",
-        "resume": "",
+        "resume": "/Nayeem_M_Muzahid_resume_1.pdf",
         "github": "https://github.com/Nym02",
         "linkedin": "https://www.linkedin.com/in/nym02/",
+        "leetcode": "https://leetcode.com/u/nym02/",
         "email": "nayeem.muzahid03@gmail.com",
         "whatsapp": "8801886509820",
         "highlights": [
@@ -109,6 +110,12 @@
                 "AI Agents",
                 "Tool Calling",
                 "Workflow Automation"
+            ]
+        },
+        {
+            "category": "Problem Solving",
+            "technologies": [
+                "264 LeetCode problems solved"
             ]
         },
         {

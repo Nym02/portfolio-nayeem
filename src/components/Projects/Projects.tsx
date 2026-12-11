@@ -16,7 +16,7 @@ export default function Projects({ projects, section }: { projects: PortfolioDat
               <article className={styles.project} key={project.name}>
                 <div><h4>{project.name}</h4><p>{project.technologies.join(" \u00b7 ")}</p></div>
                 <p className={styles.description}>{project.description}</p>
-                {(project.url || project.repository) && <a className={styles.link} href={project.url || project.repository} aria-label={`View ${project.name}`}><Icon name="arrow" /></a>}
+                {(project.url || project.repository) && <a className={styles.link} href={project.url || project.repository} target="_blank" rel="noopener noreferrer" aria-label={`View ${project.name}`}><Icon name="arrow" /></a>}
               </article>
             ))}
           </section>

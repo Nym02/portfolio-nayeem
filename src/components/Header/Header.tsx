@@ -5,7 +5,7 @@ import styles from "./Header.module.scss";
 export default function Header({ site }: { site: PortfolioData["site"] }) {
   return (
     <header className={styles.header}>
-      <a className={styles.brand} href="#">{site.brand}</a>
+      <a className={styles.brand} href="#">{site.brand.endsWith(".") ? <>{site.brand.slice(0, -1)}<span className={styles.brandDot}>.</span></> : site.brand}</a>
       <div className={styles.right}>
         <nav className={styles.nav} aria-label="Main navigation">
           {site.navigation.map((item) => <a key={item.target} href={`#${item.target}`}>{item.label}</a>)}

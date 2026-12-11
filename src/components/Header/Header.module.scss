@@ -1,7 +1,11 @@
 .header {
   display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 27px 0;
 }
-.brand { font-size: 26px; font-weight: 800; letter-spacing: -1.7px; }
+.brand {
+  font-size: 26px; font-weight: 800; letter-spacing: -1.7px;
+  &:hover { text-decoration: none; }
+}
+.brandDot { color: var(--resume-color); }
 .right, .nav { display: flex; align-items: center; gap: 28px; }
 .nav { font-size: 14px; }
 @media (max-width: 760px) { .right, .nav { gap: 15px; } }
