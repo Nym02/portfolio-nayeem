@@ -1,69 +1,69 @@
-import Image from "next/image";
+﻿import data from "@/utils/data.json";
+import Icon from "@/components/Icon";
+
+function displayUrl(url: string) {
+  return url.replace(/^https?:\/\//, "").replace(/\/$/, "");
+}
 
 export default function Home() {
-  return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+  const { site, profile, skills, projects, experience, contact, sections } = data;
+  const socials = [
+    { label: "GitHub", url: profile.github },
+    { label: "LinkedIn", url: profile.linkedin },
+    { label: "Resume", url: profile.resume },
+  ].filter((link) => link.url);
+
+  return <>
+    <input type="checkbox" id="dark-mode" className="theme-input" aria-label="Dark mode" />
+    <div className="page">
+      <a className="skip" href="#main">Skip to content</a>
+      <div className="container">
+        <header className="header">
+          <a className="brand" href="#">{site.brand}</a>
+          <div className="header-right">
+            <nav aria-label="Main navigation">{site.navigation.map((item) => <a key={item.target} href={`#${item.target}`}>{item.label}</a>)}</nav>
+            <label className="theme-toggle" htmlFor="dark-mode" title="Toggle dark mode"><span className="moon"><Icon name="moon" /></span><span className="sun"><Icon name="sun" /></span></label>
+          </div>
+        </header>
+        <main id="main">
+          <section className="hero" aria-labelledby="name">
+            <div className="hero-copy">
+              <p className="eyebrow">{profile.eyebrow}</p><h1 id="name">{profile.name}</h1>
+              <p className="role">{profile.title}</p><p className="bio">{profile.bio}</p>
+              <div className="socials">{socials.map((link) => <a href={link.url} key={link.label}>{link.label}<Icon name="arrow" /></a>)}</div>
+            </div>
+            <aside className="highlights" aria-label="Professional snapshot">{profile.highlights.map((item) => <div className="highlight" key={item.title}><Icon name={item.icon} /><div><strong>{item.title}</strong><p>{item.description}</p></div></div>)}</aside>
+          </section>
+          <section className="section" id="skills" aria-labelledby="skills-heading">
+            <p className="eyebrow">{sections.skills.eyebrow}</p><h2 id="skills-heading">{sections.skills.heading}</h2>
+            <dl className="skill-list">{skills.map((skill) => <div className="skill-row" key={skill.category}><dt>{skill.category}</dt><dd>{skill.technologies.join(", ")}</dd></div>)}</dl>
+          </section>
+          <section className="section" id="experience" aria-labelledby="experience-heading">
+            <p className="eyebrow">{sections.experience.eyebrow}</p><h2 id="experience-heading">{sections.experience.heading}</h2>
+            {experience.map((job) => <article className="job" key={`${job.company}-${job.role}`}><div><h3>{job.url ? <a href={job.url}>{job.company}</a> : job.company}</h3><p>{job.role}</p></div><p className="job-description">{job.description}</p><span className="period">{job.period}</span></article>)}
+          </section>
+          <section className="section" id="projects" aria-labelledby="projects-heading">
+            <p className="eyebrow">{sections.projects.eyebrow}</p><h2 id="projects-heading">{sections.projects.heading}</h2>
+            {(["Professional", "Personal"] as const).map((type) => {
+              const group = projects.filter((project) => project.type === type);
+              if (!group.length) return null;
+              return <section className="project-group" key={type} aria-labelledby={`${type.toLowerCase()}-projects-heading`}>
+                <h3 className="project-group-heading" id={`${type.toLowerCase()}-projects-heading`}>{type} Projects</h3>
+                {group.map((project) => <article className="project" key={project.name}><div><h4>{project.name}</h4><p>{project.technologies.join(" \u00b7 ")}</p></div><p className="project-description">{project.description}</p>{(project.url || project.repository) && <a className="project-link" href={project.url || project.repository} aria-label={`View ${project.name}`}><Icon name="arrow" /></a>}</article>)}
+              </section>;
+            })}
+          </section>
+        </main>
+        <footer className="contact section" id="contact">
+          <div><p className="eyebrow">{contact.eyebrow}</p><h2>{contact.heading}</h2></div>
+          <div className="contact-links">
+            {profile.email && <a href={`mailto:${profile.email}`}><Icon name="email" />{profile.email}</a>}
+            {profile.github && <a href={profile.github}><Icon name="github" />{displayUrl(profile.github)}</a>}
+            {profile.linkedin && <a href={profile.linkedin}><Icon name="linkedin" />{displayUrl(profile.linkedin)}</a>}
+          </div>
+        </footer>
+      </div>
     </div>
-  );
+  </>;
 }
+

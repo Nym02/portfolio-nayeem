@@ -1,0 +1,209 @@
+{
+    "site": {
+        "brand": "NM.",
+        "title": "Nayeem M. Muzahid | Portfolio",
+        "navigation": [
+            {
+                "label": "Skills",
+                "target": "skills"
+            },
+            {
+                "label": "Experience",
+                "target": "experience"
+            },
+            {
+                "label": "Projects",
+                "target": "projects"
+            },
+            {
+                "label": "Contact",
+                "target": "contact"
+            }
+        ]
+    },
+    "profile": {
+        "eyebrow": "Hello, I'm",
+        "name": "Nayeem M. Muzahid",
+        "title": "Frontend-focused Full-Stack Engineer",
+        "bio": "I build scalable web applications, visual builders and interactive user experiences, with hands-on backend development and AI integration.",
+        "resume": "",
+        "github": "https://github.com/Nym02",
+        "linkedin": "https://www.linkedin.com/in/nym02/",
+        "email": "nayeem.muzahid03@gmail.com",
+        "highlights": [
+            {
+                "icon": "briefcase",
+                "title": "5+ Years",
+                "description": "Professional experience"
+            },
+            {
+                "icon": "layers",
+                "title": "Front-End Engineer II",
+                "description": "at ROXNOR"
+            },
+            {
+                "icon": "pin",
+                "title": "Based in Bangladesh",
+                "description": "Open to opportunities"
+            }
+        ]
+    },
+    "skills": [
+        {
+            "category": "Frontend",
+            "technologies": [
+                "JavaScript",
+                "TypeScript",
+                "React",
+                "Next.js",
+                "Redux",
+                "Tailwind CSS",
+                "SCSS"
+            ]
+        },
+        {
+            "category": "Backend",
+            "technologies": [
+                "Node.js",
+                "Express.js",
+                "REST APIs",
+                "SQL"
+            ]
+        },
+        {
+            "category": "Platform & CMS",
+            "technologies": [
+                "WordPress",
+                "PHP",
+                "Elementor",
+                "Gutenberg"
+            ]
+        },
+        {
+            "category": "AI & Tools",
+            "technologies": [
+                "LLM integration",
+                "MCP",
+                "Git",
+                "Docker"
+            ]
+        }
+    ],
+    "projects": [
+        {
+            "name": "MetForm — Visual Form Builder",
+            "technologies": [
+                "React",
+                "Redux",
+                "dnd-kit",
+                "WordPress",
+                "PHP",
+                "REST API",
+                "MCP"
+            ],
+            "description": "A React-based visual form builder with configurable fields, API integrations and MCP capabilities for AI-assisted form building.",
+            "type": "Professional",
+            "url": "https://wordpress.org/plugins/metform/",
+            "repository": ""
+        },
+        {
+            "name": "ElementsKit",
+            "technologies": [
+                "JavaScript",
+                "React",
+                "Redux",
+                "jQuery",
+                "WordPress",
+                "PHP",
+                "REST API",
+                "MCP"
+            ],
+            "description": "A WordPress page-building toolkit with interactive widgets, reusable frontend components, API integrations and MCP capabilities.",
+            "type": "Professional",
+            "url": "https://wordpress.org/plugins/elementskit-lite/",
+            "repository": ""
+        },
+        {
+            "name": "GutenKit",
+            "technologies": ["React", "Redux", "WordPress", "PHP", "REST API"],
+            "description": "A Gutenberg toolkit with customizable blocks, reusable configuration interfaces and dynamic template integrations.",
+            "type": "Professional",
+            "url": "https://wordpress.org/plugins/gutenkit-blocks-addon/",
+            "repository": ""
+        },
+        {
+            "name": "EmailKit",
+            "technologies": ["Next.js", "Redux Toolkit", "Material UI", "Tailwind CSS", "WooCommerce", "WordPress"],
+            "description": "An email template builder for WooCommerce and WordPress.",
+            "type": "Professional",
+            "url": "https://wpmet.com/plugin/emailkit/",
+            "repository": ""
+        },
+        {
+            "name": "Met Starter Templates",
+            "technologies": ["React", "Redux", "WordPress Components", "WordPress", "MCP"],
+            "description": "A no-code website builder with starter templates and an MCP server for ElementsKit, MetForm and ShopEngine.",
+            "type": "Professional",
+            "url": "https://wordpress.org/plugins/met-starter-templates/",
+            "repository": ""
+        },
+        {
+            "name": "ShopEngine",
+            "technologies": ["React", "Redux", "Ant Design", "SCSS", "WordPress", "WooCommerce", "Elementor", "Gutenberg"],
+            "description": "A WooCommerce page builder for creating and customizing online stores.",
+            "type": "Professional",
+            "url": "https://wpmet.com/plugin/shopengine/",
+            "repository": ""
+        },
+        {
+            "name": "AI Triage Workflow",
+            "technologies": [
+                "Next.js",
+                "TypeScript",
+                "Tailwind CSS",
+                "Google Gemini",
+                "Zod",
+                "SQLite/Turso",
+                "Discord webhooks"
+            ],
+            "description": "An AI-powered support dashboard that analyzes tickets, drafts replies and routes them for human review, with Discord webhook delivery.",
+            "type": "Personal",
+            "url": "https://ai-triage-workflow.vercel.app/",
+            "repository": ""
+        }
+    ],
+    "experience": [
+        {
+            "company": "ROXNOR",
+            "role": "Front-End Engineer II",
+            "period": "May 2022 – Present",
+            "description": "Building and maintaining commercial products with a focus on frontend architecture, performance and developer experience.",
+            "url": ""
+        },
+        {
+            "company": "SOFTERIO",
+            "role": "Front-End Developer",
+            "period": "Jan 2021 – Apr 2022",
+            "description": "Built reusable, responsive UI components with Tailwind CSS and refactored templates to improve accessibility, cross-browser compatibility and CSS maintainability.",
+            "url": ""
+        }
+    ],
+    "contact": {
+        "eyebrow": "Get in touch",
+        "heading": "Let’s build something together."
+    },
+    "sections": {
+        "skills": {
+            "eyebrow": "Skills",
+            "heading": "Technical Expertise"
+        },
+        "projects": {
+            "eyebrow": "Projects",
+            "heading": "Selected Projects"
+        },
+        "experience": {
+            "eyebrow": "Experience",
+            "heading": "Professional Experience"
+        }
+    }
+}
