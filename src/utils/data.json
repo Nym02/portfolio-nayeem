@@ -58,8 +58,12 @@
                 "React",
                 "Next.js",
                 "Redux",
+                "HTML",
+                "CSS",
                 "Tailwind CSS",
-                "SCSS"
+                "SCSS",
+                "Ant Design",
+                "Material UI"
             ]
         },
         {
@@ -67,26 +71,56 @@
             "technologies": [
                 "Node.js",
                 "Express.js",
+                "PHP",
                 "REST APIs",
-                "SQL"
+                "Webhooks",
+                "MySQL",
+                "SQLite"
             ]
         },
         {
             "category": "Platform & CMS",
             "technologies": [
                 "WordPress",
-                "PHP",
                 "Elementor",
-                "Gutenberg"
+                "Gutenberg",
+                "WordPress Plugin Architecture",
+                "WP REST API",
+                "WooCommerce"
             ]
         },
         {
-            "category": "AI & Tools",
+            "category": "Engineering",
             "technologies": [
-                "LLM integration",
-                "MCP",
+                "Component Architecture",
+                "Visual Builders",
+                "Drag and Drop",
+                "State Management",
+                "Responsive Design",
+                "Performance Optimization"
+            ]
+        },
+        {
+            "category": "AI & Automation",
+            "technologies": [
+                "LLM Integration",
+                "Prompt Engineering",
+                "Model Context Protocol (MCP)",
+                "AI Agents",
+                "Tool Calling",
+                "Workflow Automation"
+            ]
+        },
+        {
+            "category": "Tools",
+            "technologies": [
                 "Git",
-                "Docker"
+                "GitHub",
+                "Docker",
+                "Webpack",
+                "Claude Code",
+                "Codex",
+                "Antigravity"
             ]
         }
     ],
