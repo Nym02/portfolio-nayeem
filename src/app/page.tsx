@@ -4,6 +4,7 @@ import Skills from "@/components/Skills/Skills";
 import Experience from "@/components/Experience/Experience";
 import Projects from "@/components/Projects/Projects";
 import Contact from "@/components/Contact/Contact";
+import SectionReveal from "@/components/SectionReveal";
 import data from "@/utils/data.json";
 
 export default function Home() {
@@ -11,6 +12,7 @@ export default function Home() {
     <>
       <input type="checkbox" id="dark-mode" className="theme-input" aria-label="Dark mode" defaultChecked />
       <div className="page">
+        <SectionReveal />
         <a className="skip" href="#main">Skip to content</a>
         <div className="container">
           <Header site={data.site} />
