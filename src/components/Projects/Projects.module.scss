@@ -1,0 +1,22 @@
+.group + .group { margin-top: 28px; }
+.heading { color: var(--muted); font-size: 13px; font-weight: 600; letter-spacing: .3px; }
+.project {
+  display: grid; grid-template-columns: 40% 1fr; align-items: center; gap: 24px;
+  padding: 17px 3px; border-bottom: 1px solid var(--line);
+  &:last-child { border-bottom: 0; }
+  &:has(.link) { grid-template-columns: 40% 1fr auto; }
+  p { margin: 0; color: var(--muted); font-size: 14px; }
+}
+.description { border-left: 1px solid var(--line); padding-left: 27px; }
+.link {
+  display: grid; place-items: center;
+  svg { width: 22px; height: 22px; }
+}
+@media (max-width: 760px) {
+  .project {
+    grid-template-columns: 1fr; gap: 8px 14px;
+    &:has(.link) { grid-template-columns: 1fr auto; }
+  }
+  .description { grid-column: 1; border: 0; padding: 0; }
+  .link { grid-column: 2; grid-row: 1/3; }
+}

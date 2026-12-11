@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import data from "@/utils/data.json";
-import "./globals.css";
+import "./globals.scss";
 
 export const metadata: Metadata = {
   title: data.site.title,

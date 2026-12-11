@@ -1,0 +1,23 @@
+.hero {
+  display: grid; grid-template-columns: 1.5fr 1fr; gap: 48px; align-items: center; padding: 68px 0 56px;
+}
+.hero .eyebrow { margin-bottom: 10px; }
+.role { font-size: 20px; line-height: 1.35; letter-spacing: -.4px; margin-bottom: 12px; }
+.bio { color: var(--muted); max-width: 540px; margin-bottom: 24px; }
+.socials {
+  display: flex; gap: 26px; flex-wrap: wrap; font-size: 14px; font-weight: 600;
+  a { display: inline-flex; align-items: center; gap: 5px; }
+  svg { width: 14px; height: 14px; }
+}
+.highlights { border-left: 1px solid var(--line); padding: 8px 0 8px 35px; display: grid; gap: 19px; }
+.highlight {
+  display: flex; gap: 18px; align-items: center;
+  svg { width: 23px; height: 23px; color: var(--accent); }
+  strong { display: block; font-size: 15px; }
+  p { font-size: 13px; color: var(--muted); margin: 0; }
+}
+@media (max-width: 760px) {
+  .hero { grid-template-columns: 1fr; gap: 30px; padding: 45px 0 35px; }
+  .highlights { padding-left: 20px; gap: 14px; }
+}
+@media (max-width: 480px) { .role { font-size: 18px; } }

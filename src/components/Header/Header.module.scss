@@ -1,0 +1,12 @@
+.header {
+  display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 27px 0;
+}
+.brand { font-size: 26px; font-weight: 800; letter-spacing: -1.7px; }
+.right, .nav { display: flex; align-items: center; gap: 28px; }
+.nav { font-size: 14px; }
+@media (max-width: 760px) { .right, .nav { gap: 15px; } }
+@media (max-width: 480px) {
+  .header { align-items: flex-start; gap: 12px; }
+  .right { gap: 10px; align-items: flex-start; }
+  .nav { gap: 10px; flex-wrap: wrap; justify-content: flex-end; font-size: 12px; padding-top: 7px; }
+}

@@ -1,6 +1,18 @@
 # Nayeem M. Muzahid — Portfolio
 
-A responsive personal portfolio showcasing professional experience, technical skills, and selected professional and personal projects. Built with Next.js App Router, React, and TypeScript, with content maintained in a single JSON file.
+A responsive personal portfolio showcasing professional experience, technical skills, and selected professional and personal projects. Built with Next.js App Router, React, TypeScript, and SCSS Modules, with content maintained in a single JSON file.
+
+**Live site:** [nayeem.vercel.app](https://nayeem.vercel.app/)
+
+## Technology stack
+
+- **Next.js 16** with the App Router for page rendering and metadata
+- **React 19 and TypeScript** for the portfolio components
+- **Sass and SCSS Modules** for scoped component styles; global SCSS for shared styles and themes
+- **ESLint** for code linting
+- **Vercel** for hosting
+
+Tailwind CSS is installed from the initial project setup, but the portfolio's current styles use SCSS.
 
 ## Getting started
 
@@ -31,11 +43,30 @@ Projects are grouped by their `type`, which must be `Professional` or `Personal`
 
 ## Project structure
 
-- `src/app/page.tsx` — portfolio page and section rendering
-- `src/app/layout.tsx` — root layout and metadata
-- `src/app/globals.css` — responsive styles and light/dark themes
-- `src/components/Icon.tsx` — shared SVG icons
-- `src/utils/data.json` — portfolio content
-- `public/referecene-file/portfolio.html` — original design reference
+```text
+public/
+  referecene-file/
+    portfolio.html          Original design reference
+  ...                       Static assets
+src/
+  app/
+    favicon.ico             Site icon
+    globals.scss            Base styles, layout, and themes
+    layout.tsx              Root layout and metadata
+    page.tsx                Page composition and theme control
+  components/
+    Header/                 Navigation and theme toggle
+    Hero/                   Profile, social links, and highlights
+    Skills/                 Technical expertise
+    Experience/             Professional experience
+    Projects/               Professional and personal projects
+    Contact/                Contact links
+    Icon.tsx                Shared SVG icons
+  utils/
+    data.json               Portfolio content
+    types.ts                Types derived from the content
+```
 
-The site includes a keyboard-accessible theme toggle, skip link, and responsive layouts. It uses the reference design's CSS and system font stack.
+Each section directory contains a React component and its corresponding `.module.scss` file.
+
+The site includes a keyboard-accessible theme toggle, skip link, and responsive layouts. It uses the reference design and system font stack. Keep the theme checkbox and page as siblings: the global theme selectors depend on that relationship.

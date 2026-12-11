@@ -1,0 +1,13 @@
+.contact {
+  display: grid; grid-template-columns: 1.4fr 1fr; gap: 24px; padding-bottom: 55px;
+  h2 { margin: 0; }
+}
+.links {
+  display: grid; gap: 8px; justify-self: end; font-size: 14px;
+  a { display: flex; align-items: center; gap: 12px; overflow-wrap: anywhere; }
+  svg { width: 18px; height: 18px; }
+}
+@media (max-width: 760px) {
+  .contact { grid-template-columns: 1fr; }
+  .links { justify-self: start; }
+}
