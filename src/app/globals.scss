@@ -1,16 +1,4 @@
 :root {
-  color-scheme: light;
-  --bg: #fff;
-  --text: #171717;
-  --muted: #525252;
-  --line: #dedede;
-  --accent: #303030;
-  --hover: #f6f6f6;
-  --focus: #2563eb;
-  --resume-color: #5558d9;
-}
-
-.theme-input:checked ~ .page {
   color-scheme: dark;
   --bg: #101010;
   --text: #f2f2f2;
@@ -19,6 +7,18 @@
   --accent: #b4d6a3;
   --hover: #191919;
   --focus: #b4d6a3;
+  --resume-color: #5558d9;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #fff;
+  --text: #171717;
+  --muted: #525252;
+  --line: #dedede;
+  --accent: #303030;
+  --hover: #f6f6f6;
+  --focus: #2563eb;
 }
 
 * { box-sizing: border-box; }
@@ -52,14 +52,9 @@ h3, h4 { font-size: 17px; line-height: 1.4; letter-spacing: -.25px; margin: 0; }
   &:focus { top: 10px; }
 }
 
-// The input and page are siblings so the theme works without client-side JavaScript.
 .theme-input {
   position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%);
   &:focus-visible ~ .page .theme-toggle { outline: 2px solid var(--focus); outline-offset: 4px; }
-  &:checked ~ .page .theme-toggle {
-    .moon { display: none; }
-    .sun { display: grid; }
-  }
 }
 .theme-toggle {
   display: grid; place-items: center; background: transparent; border: 1px solid var(--line);
@@ -67,7 +62,11 @@ h3, h4 { font-size: 17px; line-height: 1.4; letter-spacing: -.25px; margin: 0; }
   &:hover { background: var(--hover); }
   span { display: grid; place-items: center; }
   svg { display: block; }
+  .moon { display: none; }
+}
+:root[data-theme="light"] .theme-toggle {
   .sun { display: none; }
+  .moon { display: grid; }
 }
 
 @media (prefers-reduced-motion: no-preference) {

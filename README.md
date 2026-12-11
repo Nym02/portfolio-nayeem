@@ -69,4 +69,4 @@ src/
 
 Each section directory contains a React component and its corresponding `.module.scss` file.
 
-The site includes a keyboard-accessible theme toggle, skip link, and responsive layouts. It uses the reference design and system font stack. Keep the theme checkbox and page as siblings: the global theme selectors depend on that relationship.
+The site includes a keyboard-accessible theme toggle, skip link, and responsive layouts. The theme preference is stored in the browser and defaults to dark. The theme checkbox and page remain siblings for the focus indicator.
