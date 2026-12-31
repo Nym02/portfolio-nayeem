@@ -1,4 +1,13 @@
 .list { margin: 0; }
+.profileLink {
+  color: light-dark(#175bc0, #85baff);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+
+  svg { width: 1em; height: 1em; vertical-align: middle; }
+  &:hover, &:focus-visible { text-decoration-thickness: 2px; }
+}
 .row {
   display: grid; grid-template-columns: 25% 1fr; gap: 18px; padding: 8px 4px; border-bottom: 1px solid var(--line);
   &:last-child { border: 0; }

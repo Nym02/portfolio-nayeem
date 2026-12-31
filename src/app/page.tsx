@@ -20,7 +20,7 @@ export default function Home() {
           <Header site={data.site} />
           <main id="main">
             <Hero profile={data.profile} />
-            <Skills skills={data.skills} section={data.sections.skills} />
+            <Skills skills={data.skills} section={data.sections.skills} leetcode={data.profile.leetcode} />
             <Experience experience={data.experience} section={data.sections.experience} />
             <Projects projects={data.projects} section={data.sections.projects} />
           </main>
