@@ -24,9 +24,9 @@
     "profile": {
         "eyebrow": "Hello, I'm",
         "name": "Nayeem M. Muzahid",
-        "title": "Frontend-focused Full-Stack Engineer",
+        "title": "Full-Stack Engineer",
         "bio": "I build scalable web applications, visual builders and interactive user experiences, with hands-on backend development and AI integration.",
-        "resume": "/Nayeem_M_Muzahid_resume_1.pdf",
+        "resume": "/Nayeem_M_Muzahid_Full_Stack_Developer.pdf",
         "github": "https://github.com/Nym02",
         "linkedin": "https://www.linkedin.com/in/nym02/",
         "leetcode": "https://leetcode.com/u/nym02/",
@@ -196,6 +196,14 @@
             "type": "Professional",
             "url": "https://wpmet.com/plugin/shopengine/",
             "repository": ""
+        },
+        {
+            "name": "PulseGuard",
+            "technologies": ["Next.js", "TypeScript", "Express", "PostgreSQL", "Prisma", "Redis", "BullMQ"],
+            "description": "Monitors website and API uptime, tracks response times and helps developers investigate failed checks from a dashboard.",
+            "type": "Personal",
+            "url": "",
+            "repository": "https://github.com/Nym02/pulse-guard"
         },
         {
             "name": "AI Triage Workflow",

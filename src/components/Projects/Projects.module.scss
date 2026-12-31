@@ -26,5 +26,5 @@
 .project:focus-within { background-color: var(--hover); }
 @media (prefers-reduced-motion: no-preference) {
   .project .link svg { transition: transform 180ms ease, color 220ms ease; }
-  .project:hover .link svg, .project:focus-within .link svg { transform: translate(3px, -3px); }
+  .project:hover .link svg, .project:focus-within .link svg { transform: scale(1.1); }
 }
